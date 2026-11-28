@@ -264,3 +264,10 @@ a {
   .xl\:text-6xl { font-size: calc(60px*var(--app-text-scale,1)); }
 }
 
+/* 隐藏 Netlify 角标 */
+#nl-badge-frame,
+.netlify-badge,
+a[href*="netlify"] {
+  display: none !important;
+}
+
